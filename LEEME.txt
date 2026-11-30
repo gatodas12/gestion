@@ -1,0 +1,32 @@
+SISTEMA WEB DE PRÉSTAMOS DE BIBLIOTECA Y LABORATORIO
+Unidad Educativa Liceo Antofagasta
+
+REQUISITOS
+- XAMPP con Apache, PHP y MySQL/MariaDB.
+- Navegador web.
+
+INSTALACIÓN
+1. Descomprime la carpeta prestamos_biblioteca_laboratorio.
+2. Copia la carpeta dentro de C:\xampp\htdocs\
+3. Abre XAMPP e inicia Apache y MySQL.
+4. Entra a http://localhost/phpmyadmin
+5. Selecciona la pestaña Importar y carga el archivo database.sql.
+6. Abre http://localhost/prestamos_biblioteca_laboratorio/
+
+ACCESO INICIAL
+Usuario: admin
+Contraseña: admin123
+
+FUNCIONES INCLUIDAS
+- Inicio con resumen de estudiantes, materiales y préstamos.
+- Registro de estudiantes.
+- Registro de libros y equipos por área (Biblioteca o Laboratorio).
+- Registro de préstamos con fecha prevista de devolución.
+- Control de disponibilidad para evitar prestar dos veces el mismo material.
+- Registro de devoluciones e historial.
+
+IMPORTANTE
+- Esta es una primera versión funcional para pruebas locales y demostración académica.
+- Antes de usarla con datos reales, cambia la contraseña inicial y configura copias de seguridad.
+- La conexión a MySQL está en config.php. En una instalación XAMPP estándar el usuario es root y la contraseña está vacía.
+- El diseño usa una paleta sobria y puede personalizarse con el logotipo oficial de la unidad educativa.
